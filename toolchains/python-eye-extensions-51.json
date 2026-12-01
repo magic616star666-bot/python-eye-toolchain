@@ -128,7 +128,7 @@
       "family": "sdk",
       "version": "35",
       "download_url": "https://dl.google.com/android/repository/platform-35_r02.zip",
-      "sha256": "f5c7a3a22ad7aa0bd14ba467e8697e1e917d306699bd25622aa4419a413b9b67",
+      "sha256": "0988cacad01b38a18a47bac14a0695f246bc76c1b06c0eeb8eb0dc825ab0c8e0",
       "install_method": "sdkmanager",
       "license_requires_approval": true
     },
