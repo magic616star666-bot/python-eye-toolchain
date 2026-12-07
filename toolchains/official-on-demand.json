@@ -8,8 +8,8 @@
     "sdk": "https://dl.google.com/android/repository/repository2-1.xml"
   },
   "source_sha256": {
-    "gradle": "08a364b25ca825636b303d958bb5e543e4dfd30edf4f69621ee4f7b27996ea50",
-    "sdk": "e0e21658f189fbf221f703cbca947a5c91d661061c993f2cc435bacdf1002e3c"
+    "gradle": "0234167cd743fe32071bdbf32723787f0d9fba6e6cf888e198ff3465c7bb3ef4",
+    "sdk": "141c923d32381b94addc33e4a366d0cbf254a3846fb63967dad510b35e4f665b"
   },
   "gradle_count": 68,
   "sdk_count": 14,
