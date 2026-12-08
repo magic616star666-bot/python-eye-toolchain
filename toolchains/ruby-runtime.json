@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "kind": "ruby-runtime",
+  "note": "Ruby 3.3.6 built for Android with the NDK (API 26), with libyaml 0.2.5 and OpenSSL 3.0.15 inside. Used by the IDE's Ruby APK builder. layout = the file layout of the ZIP (libruby.so, ruby-stdlib.zip, rubylib.txt, licenses.txt). Ruby: Ruby license or BSD-2-Clause; the licences of the parts are in licenses.txt.",
+  "runtimes": [
+    {
+      "version": "3.3.6",
+      "abi": "arm64-v8a",
+      "layout": 1,
+      "url": "https://github.com/magic616star666-bot/python-eye-toolchain/releases/download/ruby-v1/ruby-android-arm64-3.3.6.zip",
+      "sha256": "181b5a22201040ae57056d0ef4ddc93d5ad172eeb98c478353f34789a3931b80",
+      "size": 6403208
+    }
+  ]
+}
