@@ -8,12 +8,26 @@
     "sdk": "https://dl.google.com/android/repository/repository2-1.xml"
   },
   "source_sha256": {
-    "gradle": "0234167cd743fe32071bdbf32723787f0d9fba6e6cf888e198ff3465c7bb3ef4",
-    "sdk": "141c923d32381b94addc33e4a366d0cbf254a3846fb63967dad510b35e4f665b"
+    "gradle": "0f6f510185d1f8ab32b457a60e3f25d6fec8eca23a179277d8dd8f7405fa726b",
+    "sdk": "a7f6a7d16d944d4db506cb826a2ffca7a3e8d65023026e627ddd9f7f9336c398"
   },
-  "gradle_count": 68,
+  "gradle_count": 70,
   "sdk_count": 14,
   "gradle": [
+    {
+      "id": "gradle-8.14.9",
+      "version": "8.14.9",
+      "url": "https://services.gradle.org/distributions/gradle-8.14.9-bin.zip",
+      "sha256": "a74b0d619ee5e00f660528209c00d653b176ff2bdd98f449573c5817c74cb8ff",
+      "phone_verified": false
+    },
+    {
+      "id": "gradle-9.9.4",
+      "version": "9.9.4",
+      "url": "https://services.gradle.org/distributions/gradle-9.9.4-bin.zip",
+      "sha256": "b2e9488498a2495d12f499d55c9a16fc48b1961ef051d384e13276e333de9f9b",
+      "phone_verified": false
+    },
     {
       "id": "gradle-9.9.3",
       "version": "9.9.3",
